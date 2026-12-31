@@ -3,7 +3,6 @@ from pathlib import Path
 import math,re,time
 import numpy as np
 from scipy.signal import resample_poly
-import sherpa_onnx
 
 def normalize(text):
     return ' '.join(re.findall(r"[^\W\d_]+",str(text).casefold(),re.UNICODE))
@@ -76,6 +75,7 @@ def contains_command(text,allowed,whole=False):
 class ZipformerText:
     supports_continuous=True
     def __init__(self,phrase,model_dir=None):
+        import sherpa_onnx
         root=Path(model_dir) if model_dir else Path(__file__).resolve().parent/'zipformer_model'
         self.allowed={normalize(phrase)}
         self.recognizer=sherpa_onnx.OfflineRecognizer.from_transducer(encoder=str(root/'encoder.int8.onnx'),decoder=str(root/'decoder.onnx'),joiner=str(root/'joiner.int8.onnx'),tokens=str(root/'tokens.txt'),num_threads=1,decoding_method='greedy_search')
