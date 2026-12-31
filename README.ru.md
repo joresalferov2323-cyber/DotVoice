@@ -39,3 +39,9 @@
 
 ## Сторонние компоненты
 См. THIRD_PARTY.md.
+
+
+## Развитие проекта
+[Как помочь](CONTRIBUTING.md) | [План развития](ROADMAP.md) | [Безопасность и приватность](SECURITY.md)
+
+[Первая публичная бета и контрольные суммы](https://github.com/joresalferov2323-cyber/DotVoice/releases/tag/v0.1.0-beta.1).

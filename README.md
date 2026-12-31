@@ -23,6 +23,8 @@ DotVoice listens for a user-defined Russian activation phrase and opens the conf
 Speech stays on the device until ChatGPT itself starts a call. No audio or conversation transcripts are stored by DotVoice, and no audio is uploaded by its recognizer. Numeric diagnostic logs are bounded. Optional enrollment retains derived features locally, not raw audio. Settings and logs live in %LOCALAPPDATA%\\DotVoice. The connectivity probe contacts chatgpt.com only after activation or a requested check. There are no analytics or account tokens in the app.
 
 ## Distribution
+[Public beta downloads and SHA-256 checksums](https://github.com/joresalferov2323-cyber/DotVoice/releases/tag/v0.1.0-beta.1).
+
 - Source archive: Python code, build scripts and documentation. No user profile, recordings, logs, credentials or runtime.
 - Portable archive: extract the entire folder and run DotVoice.exe. The launcher needs its adjacent runtime and model directories; it is not a standalone one-file executable.
 - Setup EXE: installs per user without administrator access. The app does not set auto-start until you enable it.
@@ -38,3 +40,7 @@ A microphone cannot reliably separate simultaneous loud speakers. Rare words, ba
 
 ## Third-party components
 See THIRD_PARTY.md. Model and dependency licenses are separate from the application's source license.
+
+
+## Project maintenance
+[Contribute](CONTRIBUTING.md) | [Proposed roadmap](ROADMAP.md) | [Security and privacy](SECURITY.md)
